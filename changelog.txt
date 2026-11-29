@@ -1,3 +1,11 @@
+25.12.6-r89 — 2026-11-29 20:43
+上游 openwrt-25.12 更新（2 个提交）：
+  - dnsmasq: cherrypick upstream to fix CVEs/vulns (2)
+  - dnsmasq: cherrypick upstream to fix CVEs/vulns
+本仓库变更：
+  - Auto-track upstream release tag for openwrt-version.txt
+  - Bump tracked OpenWrt version to 25.12.6
+
 25.12.6-r88 — 2026-11-29 12:48
 上游 openwrt-25.12 更新（1 个提交）：
   - build: create CONTROL before writing files-sha256sum
@@ -90,11 +98,3 @@
 上游 openwrt-25.12 更新（5 个提交）：
   - ipq806x: use custom Aruba AP-325 BDF
   - ipq-wifi: add Aruba AP-325 BDF
-  - ipq-wifi: update to latest HEAD
-  - airoha: nvmem: fix SMC function ID for eFuse read
-  - airoha: backport nvmem support for SMC eFUSE
-
-25.12.5-r76 — 2026-11-12 20:02
-上游 openwrt-25.12 更新（2 个提交）：
-  - ipq806x: set device-specific mac for AP-325
-  - imx: disable unused 8250 serial driver
