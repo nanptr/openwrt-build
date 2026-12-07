@@ -1,3 +1,26 @@
+25.12.6-r93 — 2026-12-07 21:33
+上游 openwrt-25.12 更新（20 个提交）：
+  - libpcap: update to 1.10.7
+  - mediatek: comfast cf-wr632ax: add all-in-UBI layout
+  - mediatek: filogic: comfast cf-wr632ax: replace label with openwrt,netdev-name
+  - mediatek: filogic: comfast cf-wr632ax: add fan tachometer & increase PWM period
+  - hostapd: fix GTK rekey on dynamic VLANs
+  - hostapd: backport the VLAN of the PSK on FT-PSK roaming
+  - hostapd: ucode: don't crash in set_bss_order() on a BSS that is gone
+  - hostapd: ubus bss_transition_request frees its neighbour report buffer
+  - hostapd: ubus bss_transition_request refuses values its fields cannot hold
+  - hostapd: ubus: drop the bans of a BSS that goes away
+  - hostapd: ubus: count a reference only for a BSS object that was added
+  - hostapd: ubus: count a reference only for a BSS object that was added
+  - hostapd: stop building the MBO transition IE from uninitialised values
+  - hostapd: ucode: fix per-station PSK list parsing in sta_auth
+  - airoha: fix TX fragment loop handling
+  - ipq40xx: include TP-Link Deco M5 board data
+  - ipq40xx: add support for TP-Link Deco-M5
+  - kernel: add kmod-leds-lp5521
+  - ucode: mark source file handles close-on-exec
+  - kselftests-bpf: prevent target flags leaking through SAN_LDFLAGS
+
 25.12.6-r92 — 2026-12-06 20:01
 上游 openwrt-25.12 更新（21 个提交）：
   - base-files: sysupgrade: keep changed apk conffiles with -o
@@ -75,26 +98,3 @@
   - linux-firmware: update to 20260916
   - linux-firmware: update to 20260910
   - linux-firmware: update to 20260810
-  - linux-firmware: update 20260622
-  - linux-firmware: update to 20260519
-  - firmware: better specify the supported WiFi chip for basic AN7581 NPU FW
-  - linux-firmware: update to 20260410
-  - linux-firmware: update to 20260309
-
-25.12.5-r84 — 2026-11-23 20:19
-上游 openwrt-25.12 更新（4 个提交）：
-  - kernel: bump 6.12 to 6.12.118
-  - kernel: bump 6.12 to 6.12.117
-  - kernel: add missing patch headers
-  - kernel: add missing patch header lines
-本仓库变更：
-  - uci-defaults: restore OTA proxy injection and nikki cache persistence
-
-25.12.5-r83 — 2026-11-22 10:13
-上游 openwrt-25.12 更新（7 个提交）：
-  - airoha: Fix NPU mailbox DMA direction (CVE-2026-68330)
-  - ramips: mt7620: enable LIST_HARDENED again
-  - ramips: rt305x: keep the kernel code out of the first 32 KiB
-  - ramips: free the padding in front of the kernel text
-  - generic: mips: keep module code out of the first 32 KiB
-  - ramips: mt7620: drop the workarounds for the EPC erratum
