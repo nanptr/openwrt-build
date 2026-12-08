@@ -1,3 +1,10 @@
+25.12.6-r94 — 2026-12-08 23:41
+上游 openwrt-25.12 更新（4 个提交）：
+  - ucode: close source files after their compilation
+  - mac80211: update to version 6.18.67
+  - kernel: bump 6.12 to 6.12.121
+  - airoha: an7583: add PCIe PHY and controllers support
+
 25.12.6-r93 — 2026-12-07 21:33
 上游 openwrt-25.12 更新（20 个提交）：
   - libpcap: update to 1.10.7
@@ -91,10 +98,3 @@
   - airoha: fix MDIO regmap error handling (CVE-2025-68187)
   - ipq806x: refresh patches
   - ipq806x: backport stmmac UDP checksum fixes
-  - rockchip: enable SDIO Wi-Fi on NanoPi R2S Plus
-  - generic: backport SDIO UHS fixes for cards misreporting S18A
-  - tools/7z: update to 26.03
-  - linux-firmware: update to 20261019
-  - linux-firmware: update to 20260916
-  - linux-firmware: update to 20260910
-  - linux-firmware: update to 20260810
