@@ -1,3 +1,7 @@
+25.12.6-r95 — 2026-12-10 00:37
+上游 openwrt-25.12 更新（1 个提交）：
+  - airoha: replace all the clk patches with upstream version
+
 25.12.6-r94 — 2026-12-08 23:41
 上游 openwrt-25.12 更新（4 个提交）：
   - ucode: close source files after their compilation
@@ -94,7 +98,3 @@
 25.12.5-r85 — 2026-11-24 22:02
 上游 openwrt-25.12 更新（17 个提交）：
   - ipq40xx: fix sysupgrade images for Netgear Orbi
-  - airoha: fix watchdog zero clock frequency (CVE-2026-68356)
-  - airoha: fix MDIO regmap error handling (CVE-2025-68187)
-  - ipq806x: refresh patches
-  - ipq806x: backport stmmac UDP checksum fixes
