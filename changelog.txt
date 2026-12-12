@@ -1,3 +1,10 @@
+25.12.6-r98 — 2026-12-13 03:05
+上游 openwrt-25.12 更新（4 个提交）：
+  - net: mediatek: retire only the expired bridge subflow
+  - ipq806x: mr42/mr52: power the TLC59108 LED controller
+  - busybox: backport udhcpc, nslookup, tar and awk fixes
+  - busybox: backport tar fixes from 1.38.0
+
 25.12.6-r97 — 2026-12-12 03:50
 上游 openwrt-25.12 更新（18 个提交）：
   - airoha: an7581: wire Serdes ports to the SCU PHY provider
@@ -91,10 +98,3 @@
   - mac80211: realtek: relax 8822B 2.4 GHz ETSI EDCCA threshold
   - … 等共 21 个提交
 
-25.12.6-r91 — 2026-12-04 12:46
-上游 openwrt-25.12 更新（9 个提交）：
-  - kernel: load vmware net modules early
-  - imagebuilder: add command to list supported filesystems
-  - imagebuilder: align help text items
-  - imagebuilder: suppress rootfs image when filesystem specified
-  - imagebuilder: allow to specify filesystem
