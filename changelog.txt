@@ -1,3 +1,7 @@
+25.12.6-r99 — 2026-12-14 02:01
+上游 openwrt-25.12 更新（1 个提交）：
+  - bmips: sercomm: use the relocate loader for the kernel
+
 25.12.6-r98 — 2026-12-13 03:05
 上游 openwrt-25.12 更新（4 个提交）：
   - net: mediatek: retire only the expired bridge subflow
@@ -94,7 +98,3 @@
   - kernel: bump 6.12 to 6.12.120
   - kernel: bump 6.12 to 6.12.119
   - mac80211: handle sk_requests_wifi_status upstream backport
-  - mbedtls: update to 3.6.8
-  - mac80211: realtek: relax 8822B 2.4 GHz ETSI EDCCA threshold
-  - … 等共 21 个提交
-
